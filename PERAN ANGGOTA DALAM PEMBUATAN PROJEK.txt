@@ -1,0 +1,21 @@
+## **PERAN ANGGOTA DALAM PEMBUATAN PROYEK PERCOBAAN**
+
+**1. Akmal Muhammad**
+- menentukan topik dan konsep proyek yang akan dikerjakan.
+- Berkontribusi dalam pembuatan dan pengembangan kode program.
+- Menyusun dan menyiapkan dataset untuk pengujian.
+- Melakukan pengujian serta menganalisis hasil percobaan dan membantu penulisan laporan.
+_ melakukan analisis terhadap hasil yang didapatkan
+
+**2. Fakhri Aulia**
+- Berkontribusi dalam pembuatan dan pengembangan kode program.
+- Mencari sumber referensi dan materi pendukung proyek.
+- Melakukan pengujian serta menganalisis hasil percobaan.
+- Melakukan penyusunan laporan akhir.
+
+**3. Dylan Pradivta R.**
+- Bersama anggota lain menentukan topik dan konsep proyek yang akan dikerjakan.
+- Berkontribusi dalam pembuatan dan pengembangan kode program.
+- Mencari sumber referensi dan membantu penyusunan dataset.
+- Melakukan pengujian serta menganalisis hasil percobaan.
+- Membantu penyusunan laporan proyek.
